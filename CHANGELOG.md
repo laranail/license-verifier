@@ -15,6 +15,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- The README sent vulnerability reports to `opensource@simtabi.com`, the community inbox. It now names
+  `security@simtabi.com`, the dedicated disclosure address.
 - **The grace period never applied when the cache store serializes values with
   `cache.serializable_classes` restricted.** `LicenseManager` cached its last good result as
   `['result' => VerificationResult, 'at' => int]`, a PHP object. Laravel 13 unserializes only the
